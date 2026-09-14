@@ -2,7 +2,7 @@
 
 I'm Youssef, a Computer Science student with a strong background in mathematics and reverse engineering who fell down the zero-knowledge rabbit hole. I spend most of my time breaking zero-knowledge systems, digging into blockchain infrastructure, and contributing to the development of ZK proving systems. I'm currently contributing security research to the Ethereum Foundation's LeanVM, a ZKVM for Ethereum's post-quantum future.
 
-Documenting my journy on [X](https://x.com/Youssef23__)
+Documenting my journey on [X](https://x.com/Youssef23__)
 
 
 ## Open Source Findings
