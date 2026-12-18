@@ -49,7 +49,7 @@ I'm Youssef, a Computer Science student with a strong background in mathematics 
 
 
 ## blogs & Talks
-[Hosted a podcast with Marco from Zksecurity](https://x.com/Youssef23__/status/2053331866489324022)
+[Hosted a podcast with Marco from Zksecurity](https://www.youtube.com/watch?v=ODoNE0iNomw)
 
 [Like For Real, What Are These ZKP Abbreviations](https://youssef23.notion.site/Like-For-Real-What-Are-These-ZKP-Abbreviations-397058a005af8024997cefcc9287a0a7)
 
